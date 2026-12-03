@@ -1,0 +1,7 @@
+{
+  "name": "renovate-reproduction-pr-creation-comment",
+  "private": true,
+  "dependencies": {
+    "is-number": "6.0.0"
+  }
+}
