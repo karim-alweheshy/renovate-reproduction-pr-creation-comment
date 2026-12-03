@@ -10,7 +10,8 @@
       "matchPackageNames": [
         "is-number"
       ],
-      "prCreationComment": "/example-review"
+      "prCreationComment": "/example-review",
+      "allowedVersions": "6.0.0"
     }
   ]
 }
